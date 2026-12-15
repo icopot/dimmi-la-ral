@@ -13,14 +13,14 @@ posting and shows it next to **Apply** and **Save**: `RAL 30 - 33k` ("RAL" is th
 gross annual salary). If there isn't one, it tells you right away: `RAL NA`.
 
 Lo script è / The script is [linkedin-mostra-ral.user.js](linkedin-mostra-ral.user.js).
-
----
+  
 <p align="center">
   <img src="esempio-ral.png" alt="Esempio di bottone verde contenente la RAL" width="700">
   <br>
   <em>Esempio di bottone verde contenente la RAL</em>
 </p>
----
+
+  
 
 ## 🇮🇹 Italiano
 
